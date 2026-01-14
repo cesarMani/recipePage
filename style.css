@@ -1,0 +1,191 @@
+@font-face {
+    font-family: "Young-serif-font";
+    src: url(assets/fonts/young-serif/YoungSerif-Regular.ttf);
+}
+
+@font-face {
+    font-family: "Outfit-font";
+    src: url(assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Outfit-font";
+}
+
+:root{
+    --white-color: hsl(0, 0%, 100%);
+    --stone-lighter: hsl(30, 54%, 90%);
+    --stone-light: hsl(30, 18%, 87%);
+    --stone-medium: hsl(30, 10%, 34%);
+    --stone-strong: hsl(24, 5%, 18%);
+    --brown-color: hsl(14, 45%, 36%);
+    --rose-strong: hsl(332, 51%, 32%);
+    --rose-light: hsl(330, 100%, 98%);
+}
+
+/* global fonts and colors */
+h1, h2{
+    font-family: "Young-serif-font";
+    font-weight: 400;
+}
+
+h2{
+    color: var(--brown-color);
+}
+
+p, li{
+    color: var(--stone-medium);
+    line-height: 150%;
+}
+
+li span{
+    color: var(--stone-medium);
+    font-weight: 600;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--stone-lighter);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem;
+}
+
+/* header container */
+header, main{
+    width: 50%;
+    padding: 2rem;
+    background-color: var(--white-color);
+}
+
+header{
+    border-radius: 1rem 1rem 0 0;
+    padding-bottom: 0;
+}
+
+header img{
+    width: 100%;
+    border-radius: 1rem;
+}
+
+header h1{
+    color: var(--stone-strong);
+    margin: 1.5rem 0;
+}
+
+.preparation-container{
+    background-color: var(--rose-light);
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    margin-top: 2rem;
+}
+
+.preparation-container h3{
+    color: var(--rose-strong);
+    font-family: "Outfit-font";
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+/* body containers main and body */
+.preparation-container ul,
+.instructions-container ul,
+.instructions-container ol{
+    padding: 1rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.preparation-container ul li,
+.instructions-container ul li,
+.instructions-container ol li{
+    padding-left: 1rem;
+}
+
+.preparation-container ul li::marker{
+    color: var(--rose-strong);
+}
+
+/* main content */
+main{
+    border-radius: 0 0 1rem 1rem;
+}
+
+.instructions-container ul li::marker,
+.instructions-container ol li::marker{
+    color: var(--brown-color);
+    font-weight: 700;
+}
+
+/* nutrition container */
+.nutrition-container p{
+    margin: 1rem 0;
+}
+
+.nutrition-info-container{
+    display: flex;
+}
+
+.nutrition-info-container ul{
+    list-style: none;
+    width: 50%;
+}
+
+.nutrition-info-container ul li{
+    border-bottom: 1px solid var(--stone-light);
+    padding: .5rem 0 .5rem 1.5rem;
+}
+
+.nutrition-info-container ul li:last-child{
+    border-bottom: none;
+}
+
+.nutrition-facts{
+    color: var(--brown-color);
+    font-weight: 700;
+}
+
+/* footer  */
+.attribution{
+    margin: 3rem 0 1rem;
+    text-align: center;
+}
+
+.attribution a{
+    text-decoration: none;
+    cursor: pointer;
+    color: var(--brown-color);
+    opacity: 0.9;
+    transition: ease-in-out 0.3s;
+}
+
+.attribution a:hover{
+    opacity: 1;
+}
+
+/* responsive */
+@media (max-width: 800px){
+    body{
+        padding: 1rem;
+    }
+
+    header, main{
+        width: 90%;
+    }
+}
+
+@media (max-width: 400px){
+    body{
+        padding: 0;
+    }
+
+    header, main{
+        width: 100%;
+    }
+}
